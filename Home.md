@@ -1,5 +1,6 @@
 Welcome to the web_2112500950 wiki!
 
-![image](https://user-images.githubusercontent.com/127705125/227829190-2f045307-5a32-44d4-bf9b-571f5ba46ded.png)
-![image](https://user-images.githubusercontent.com/127705125/227829132-2b7df43b-6a8d-4a25-90ab-0099c3275c86.png)
+![image](https://user-images.githubusercontent.com/127705125/227855629-034ba587-2487-4d6b-b643-532b4f83f944.png)
+![image](https://user-images.githubusercontent.com/127705125/227855705-954bcf54-d165-467c-af73-b23ca52421de.png)
+
 
